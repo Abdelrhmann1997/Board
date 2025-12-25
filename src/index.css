@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@theme {
+  --font-Plus-Jakarta: "Plus Jakarta Sans", sans-serif;
+  --main-purple: #635FC7;
+  --main-purple-hover: #A8A4FF;
+  --white: #FFFFFF;
+  --black: #000112;
+  --very-dark-grey: #1E1E1E;
+  --dark-grey: #2B2C37;
+  --lines: #3E3F4E;
+  --medium-grey: #828FA3;
+  --lines-light: #E4EBFA;
+  --light-grey: #F4F7FD;
+  --red: #EA5555;
+  --red-hover: #FF9898;
+
+  --text-heading-s: 0.75rem;
+  --text-heading-m: 0.9rem;
+  --text-heading-l: 1.125rem;
+  --text-heading-xl: 1.5rem;
+
+  --text-body-m: 0.75rem;
+  --text-body-l: 0.8125rem;
+
+  --font-heading: 700;
+  --font-body-m: 700;
+  --font-body-l: 500;
+
+  --rounded-4px: 4px;
+
+  --width-480: 480px;
+}
+@layer utilities {
+  /* Backgrounds */
+  .bg-main-purple { background-color: var(--main-purple); }
+  .bg-main-purple-hover { background-color: var(--main-purple-hover); }
+
+  .bg-white { background-color: var(--white); }
+  .bg-black { background-color: var(--black); }
+
+  .bg-very-dark-grey { background-color: var(--very-dark-grey); }
+  .bg-dark-grey { background-color: var(--dark-grey); }
+  .bg-medium-grey { background-color: var(--medium-grey); }
+
+  .bg-lines { background-color: var(--lines); }
+  .bg-lines-light { background-color: var(--lines-light); }
+
+  .bg-light-grey { background-color: var(--light-grey); }
+
+  .bg-red { background-color: var(--red); }
+  .bg-red-hover { background-color: var(--red-hover); }
+
+  /* Text */
+  .text-main-purple { color: var(--main-purple); }
+  .text-white { color: var(--white); }
+  .text-black { color: var(--black); }
+  .text-medium-grey { color: var(--medium-grey); }
+  .text-red { color: var(--red); }
+
+  /* Borders */
+  .border-lines { border-color: var(--lines); }
+  .border-lines-light { border-color: var(--lines-light); }
+  .border-light-grey { border-color: var(--light-grey); }
+  .border-red { border-color: var(--red); }
+
+  .hover\:bg-main-purple-hover:hover {background-color: var(--main-purple-hover);}
+  .hover\:bg-main-purple:hover {background-color: var(--main-purple);}
+  .hover\:bg-red-hover:hover {background-color: var(--red-hover);}
+  .hover\:bg-dark-grey:hover {background-color: var(--dark-grey);}
+
+  .mytransition {transition: 0.3s;}
+}
+/* :root {
+  /* background-color: #242424; } */
+
+
+
+
+
